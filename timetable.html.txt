@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Study Timetable</title>
+<style>
+body{
+font-family:Arial;
+background:#f5f7ff;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+table{
+border-collapse:collapse;
+background:white;
+box-shadow:0 5px 20px rgba(0,0,0,0.1);
+}
+
+th,td{
+padding:15px 20px;
+text-align:center;
+}
+
+th{
+background:#4facfe;
+color:white;
+}
+
+tr:nth-child(even){
+background:#f2f2f2;
+}
+</style>
+</head>
+
+<body>
+
+<table border="1">
+
+<tr>
+<th>Time</th>
+<th>18h-18h30</th>
+<th>19h-19h30</th>
+<th>20h-20h30</th>
+<th>21h-21h30</th>
+</tr>
+
+<tr>
+<td>Thứ 2</td>
+<td>Japanese</td>
+<td>DSA + Java</td>
+<td>Front-end</td>
+<td>Back-end</td>
+</tr>
+
+<tr>
+<td>Thứ 3</td>
+<td>German</td>
+<td>Java</td>
+<td>Database</td>
+<td>OOP</td>
+</tr>
+
+<tr>
+<td>Thứ 4</td>
+<td>Japanese</td>
+<td>DSA + Java</td>
+<td>UI/UX</td>
+<td>Java</td>
+</tr>
+
+<tr>
+<td>Thứ 5</td>
+<td>German</td>
+<td>Database</td>
+<td>JS</td>
+<td>Front-end</td>
+</tr>
+
+<tr>
+<td>Thứ 6</td>
+<td>Japanese</td>
+<td>Web design</td>
+<td>Back-end</td>
+<td>UI/UX</td>
+</tr>
+
+</table>
+
+</body>
+</html>
