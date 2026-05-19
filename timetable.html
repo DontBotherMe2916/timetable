@@ -1,94 +1,23 @@
-<!DOCTYPE html>
-<html>
-<head>
-<title>Study Timetable</title>
-<style>
-body{
-font-family:Arial;
-background:#f5f7ff;
-display:flex;
-justify-content:center;
-align-items:center;
-height:100vh;
-}
+def sapxep(A):
+    for i in range(len(A)):
+        j = i
+        while j > 0 and A[j] < A[j-1]:
+            A[j], A[j-1] = A[j-1], A[j]
+            j = j - 1
 
-table{
-border-collapse:collapse;
-background:white;
-box-shadow:0 5px 20px rgba(0,0,0,0.1);
-}
+def kt_hoanvi(A):
+    sapxep(A)
 
-th,td{
-padding:15px 20px;
-text-align:center;
-}
+    for i in range(len(A)):
+        if A[i] != i + 1:
+            return False
 
-th{
-background:#4facfe;
-color:white;
-}
+    return True
 
-tr:nth-child(even){
-background:#f2f2f2;
-}
-</style>
-</head>
+# Chương trình chính
+A = [2,1,4,3]
 
-<body>
-
-<table border="1">
-
-<tr>
-<th>Time</th>
-<th>18h-18h30</th>
-<th>19h-19h30</th>
-<th>20h-20h30</th>
-<th>21h-21h30</th>
-</tr>
-
-<tr>
-<td>Thứ 2</td>
-<td>Japanese</td>
-<td>DSA + Java</td>
-<td>Front-end</td>
-<td>Back-end</td>
-</tr>
-
-<tr>
-<td>Thứ 3</td>
-<td>German</td>
-<td>Java</td>
-<td>Database</td>
-<td>OOP</td>
-</tr>
-
-<tr>
-<td>Thứ 4</td>
-<td>Japanese</td>
-<td>DSA + Java</td>
-<td>UI/UX</td>
-<td>Java</td>
-</tr>
-
-<tr>
-<td>Thứ 5</td>
-<td>German</td>
-<td>Database</td>
-<td>JS</td>
-<td>Front-end</td>
-</tr>
-
-<tr>
-<td>Thứ 6</td>
-<td>Japanese</td>
-<td>Web design</td>
-<td>Back-end</td>
-<td>UI/UX</td>
-</tr>
-
-</table>
-
-</body>
-</html>
-
-//https://dontbotherme2916.github.io/timetable/timetable.html//
+if kt_hoanvi(A):
+    print("CO")
+else:
+    print("KHONG")
